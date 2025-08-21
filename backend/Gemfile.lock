@@ -174,7 +174,7 @@ GEM
     nokogiri (1.18.9)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
-    nokogiri (1.18.9-x86_64-linux-gnu)
+    nokogiri (1.18.9-x64-mingw-ucrt)
       racc (~> 1.4)
     ostruct (0.6.3)
     parallel (1.27.0)
@@ -298,7 +298,6 @@ GEM
       thor (>= 1.3.1)
     sqlite3 (2.6.0)
       mini_portile2 (~> 2.8.0)
-    sqlite3 (2.6.0-x86_64-linux-gnu)
     sshkit (1.24.0)
       base64
       logger
@@ -311,13 +310,14 @@ GEM
     stringio (3.1.7)
     thor (1.4.0)
     thruster (0.1.15)
-    thruster (0.1.15-x86_64-linux)
     timeout (0.4.3)
     turbo-rails (2.0.16)
       actionpack (>= 7.1.0)
       railties (>= 7.1.0)
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
+    tzinfo-data (1.2025.2)
+      tzinfo (>= 1.0.0)
     unicode-display_width (3.1.5)
       unicode-emoji (~> 4.0, >= 4.0.4)
     unicode-emoji (4.0.4)
@@ -338,7 +338,7 @@ GEM
     zeitwerk (2.7.3)
 
 PLATFORMS
-  ruby
+  x64-mingw-ucrt
   x86_64-linux
 
 DEPENDENCIES
